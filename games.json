@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "universal": "",
+  "games": [
+    {
+      "name": "Flee the Facility",
+      "placeIds": [893973440],
+      "gameIds": [],
+      "script": "",
+      "status": "working"
+    },
+    {
+      "name": "DOORS",
+      "placeIds": [6516141723],
+      "gameIds": [2440500124],
+      "script": "",
+      "status": "working"
+    }
+  ]
+}
